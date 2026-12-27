@@ -39,11 +39,25 @@ body { min-width: 320px; min-height: 100vh; margin: 0; background: #f6ebe0; }
 }
 .draw-trigger {
   position: absolute; z-index: 4;
-  left: 24%; top: 51.5%; width: 15.6%; height: 37.2%;
-  padding: 0; border: 0; border-radius: 48% 48% 50% 50% / 34% 34% 30% 30%;
+  /* Sheep and diamond plaque within the original 1920 × 1080 poster. */
+  left: 24.375%; top: 51.85185%; width: 14.79167%; height: 36.2963%;
+  clip-path: polygon(
+    49.65% 1.02%, 55.28% 2.30%, 59.15% 7.14%, 64.44% 7.14%, 69.37% 8.93%,
+    72.89% 14.03%, 79.58% 15.31%, 83.45% 18.37%, 85.56% 22.96%, 83.10% 26.28%,
+    90.49% 28.57%, 94.72% 32.14%, 94.72% 35.20%, 91.20% 37.76%, 83.45% 38.52%,
+    87.32% 41.33%, 87.32% 44.64%, 90.85% 46.43%, 91.55% 48.72%, 96.48% 51.79%,
+    99.30% 57.40%, 97.54% 61.73%, 92.96% 63.78%, 94.37% 68.11%, 92.25% 71.43%,
+    54.93% 97.96%, 50.35% 99.23%, 45.77% 97.96%, 8.10% 71.17%, 6.34% 68.11%,
+    8.10% 63.52%, 3.52% 62.50%, 1.06% 59.18%, 1.76% 54.85%, 4.93% 51.28%,
+    8.80% 48.98%, 9.86% 46.17%, 13.73% 44.64%, 14.08% 41.33%, 17.61% 38.27%,
+    8.80% 38.27%, 5.28% 35.71%, 5.28% 32.40%, 9.51% 28.83%, 17.61% 26.28%,
+    14.44% 23.21%, 14.44% 19.90%, 17.25% 16.33%, 23.59% 14.29%, 26.76% 9.44%,
+    30.99% 7.40%, 39.44% 7.14%, 43.66% 2.55%
+  );
+  padding: 0; border: 0;
   background: transparent; cursor: pointer; touch-action: manipulation;
 }
-.draw-trigger:focus-visible { outline: 3px solid #bc7544; outline-offset: -4px; }
+.draw-trigger:focus-visible { background: #ffe39755; }
 .draw-trigger:disabled { cursor: not-allowed; }
 .game-card { container-type: inline-size; }
 .store, .customer {
